@@ -1,7 +1,8 @@
 {
   "google_sheet_endpoint": "https://script.google.com/macros/s/AKfycbwQC9tn-BElYqZnRVXamkrEo1yIkmMZcijmNEd4nBLHTeOeWsGrsglI06L_51widdtk/exec",
-  "week": 35,
+  "week": 36,
   "paused": [
+    "Anett Marvet",
     "Linnea Süvari"
   ],
   "name_color": "#c85612",
