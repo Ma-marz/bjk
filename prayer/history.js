@@ -484,6 +484,67 @@ window.BJK_PRAYER_HISTORY = {
           "Anett Marvet"
         ]
       }
+    },
+    "37": {
+      "week": 37,
+      "date": "2026-12-06",
+      "names": [
+        "Anett Marvet",
+        "Eliisabet Toodo",
+        "Katariina Petermann",
+        "Karolina Louise Schultz",
+        "Linnea S\u00fcvari",
+        "Markus Martin",
+        "Stefan Carl Seppel",
+        "Paul Kask",
+        "Leo Kask",
+        "Ott Rahuvarm",
+        "Kristofer Petermann"
+      ],
+      "cycle_start": 35,
+      "offset": 5,
+      "assignments": {
+        "Karolina Louise Schultz": "Linnea S\u00fcvari",
+        "Markus Martin": "Kristofer Petermann",
+        "Stefan Carl Seppel": "Katariina Petermann",
+        "Ott Rahuvarm": "Leo Kask",
+        "Paul Kask": "Anett Marvet",
+        "Linnea S\u00fcvari": "",
+        "Kristofer Petermann": "Karolina Louise Schultz",
+        "Katariina Petermann": "Markus Martin",
+        "Leo Kask": "Stefan Carl Seppel",
+        "Anett Marvet": "",
+        "Eliisabet Toodo": "Paul Kask"
+      },
+      "base_assignments": {
+        "Karolina Louise Schultz": "Linnea S\u00fcvari",
+        "Markus Martin": "Kristofer Petermann",
+        "Stefan Carl Seppel": "Katariina Petermann",
+        "Ott Rahuvarm": "Leo Kask",
+        "Paul Kask": "Anett Marvet",
+        "Linnea S\u00fcvari": "Eliisabet Toodo",
+        "Kristofer Petermann": "Karolina Louise Schultz",
+        "Katariina Petermann": "Markus Martin",
+        "Leo Kask": "Stefan Carl Seppel",
+        "Anett Marvet": "Ott Rahuvarm",
+        "Eliisabet Toodo": "Paul Kask"
+      },
+      "extra_volunteers": [
+        "Markus Martin",
+        "Stefan Carl Seppel"
+      ],
+      "paused": [
+        "Anett Marvet",
+        "Linnea S\u00fcvari"
+      ],
+      "extra_assignments": {
+        "Markus Martin": [
+          "Eliisabet Toodo"
+        ],
+        "Stefan Carl Seppel": [
+          "Ott Rahuvarm"
+        ]
+      }
     }
   }
 };
